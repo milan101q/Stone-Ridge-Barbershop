@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO -->
+    <title>Stone Ridge Barber Shop | Premium Grooming in Aldie, VA</title>
+    <meta name="description" content="Stone Ridge Barber Shop in Aldie, VA. Classic cuts, precision fades, and expert grooming in the heart of the Stone Ridge community. Open 7 days a week.">
+    <meta name="keywords" content="Stone Ridge Barber Shop, Barber Shop Aldie VA, Haircuts Stone Ridge, Village Center Plaza Barber, Aldie VA Barbershop, Professional Grooming Aldie">
+    <meta name="author" content="Stone Ridge Barber Shop">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%2378350f'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='45' fill='white'%3ESR%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stoneridgebarbershop.com/">
+    <meta property="og:title" content="Stone Ridge Barber Shop | Modern Craft & Heritage">
+    <meta property="og:description" content="Premium grooming and classic cuts in the Stone Ridge community. Visit us at Village Center Plaza.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- JSON-LD Structured Data for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarberShop",
+      "name": "Stone Ridge Barber Shop",
+      "image": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=1000",
+      "url": "https://stoneridgebarbershop.com",
+      "telephone": "(703) 327-3124",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "42020 Village Center Plaza #110",
+        "addressLocality": "Aldie",
+        "addressRegion": "VA",
+        "postalCode": "20105",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.9372,
+        "longitude": -77.5385
+      },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "19:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "17:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "17:00" }
+      ],
+      "priceRange": "$$"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0c0c0c; color: white; margin: 0; }
+        .font-modern { font-family: 'Syncopate', sans-serif; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #b45309; border-radius: 10px; }
+        .glass { background: rgba(20, 20, 20, 0.75); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.03); }
+        .accent-gradient { background: linear-gradient(to right, #ffffff, #fbbf24); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .bg-amber-shimmer { background: linear-gradient(135deg, #b45309 0%, #78350f 100%); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/client": "https://esm.sh/react-dom@^19.2.3/client",
+    "path": "https://esm.sh/path@^0.12.7",
+    "url": "https://esm.sh/url@^0.11.4",
+    "vite": "https://esm.sh/vite@^7.3.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" data-type="module">
+        import React, { useState, useEffect } from 'react';
+        import { createRoot } from 'react-dom/client';
+
+        const INFO = {
+            name: "Stone Ridge Barber Shop",
+            branch: "Aldie",
+            address: "42020 Village Center Plaza #110, Aldie, VA 20105",
+            center: "Stone Ridge community",
+            phone: "(703) 327-3124",
+            mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=42020+Village+Center+Plaza+110+Aldie+VA+20105",
+            reviewUrl: "https://www.google.com/maps/place/Stone+Ridge+Barber+Shop/@38.9395115,-77.5476565,17z/data=!4m8!3m7!1s0x89b641cdb3280e35:0x43749a460585b64d!8m2!3d38.9395115!4d-77.5476565!9m1!1b1!16s%2Fg%2F1tf36vf8?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+            hours: [
+                { day: "Monday", time: "9:00 AM – 7:00 PM" },
+                { day: "Tuesday", time: "9:00 AM – 7:00 PM" },
+                { day: "Wednesday", time: "9:00 AM – 7:00 PM" },
+                { day: "Thursday", time: "9:00 AM – 7:00 PM" },
+                { day: "Friday", time: "9:00 AM – 7:00 PM" },
+                { day: "Saturday", time: "8:00 AM – 5:00 PM" },
+                { day: "Sunday", time: "10:00 AM – 5:00 PM" }
+            ],
+            services: [
+                { name: "Signature Haircut", desc: "Our standard for excellence. Precision cut, neck shave, and clean styling." },
+                { name: "Skin Fade", desc: "A flawless transition from skin to hair, tailored to your head shape." },
+                { name: "Beard Sculpture", desc: "Reshaping and detailing of the beard with hot towel treatment." },
+                { name: "The Classic Shave", desc: "Traditional straight-razor shave with steam towels and facial massage." },
+                { name: "Youth Grooming", desc: "Stylish cuts for the younger gentlemen of Stone Ridge." },
+                { name: "Senior Classic", desc: "Traditional styles for our valued senior community members." }
+            ]
+        };
+
+        const Logo = () => (
+            <div className="flex items-center space-x-3 cursor-pointer group" onClick={() => window.scrollTo({top:0, behavior:'smooth'})}>
+                <div className="w-10 h-10 bg-amber-900 flex items-center justify-center rounded-xl shadow-[0_0_15px_rgba(180,83,9,0.3)] transform group-hover:rotate-6 transition-transform border border-amber-500/30 shrink-0">
+                    <span className="font-modern font-bold text-white text-lg">SR</span>
+                </div>
+                <div className="flex flex-col">
+                    <span className="font-modern font-bold text-sm sm:text-base tracking-tighter leading-none uppercase">Stone Ridge Barber Shop</span>
+                    <span className="text-[10px] uppercase font-black tracking-widest text-amber-500">{INFO.branch}</span>
+                </div>
+            </div>
+        );
+
+        const Stars = ({ className = "w-4 h-4" }) => (
+            <div className="flex gap-0.5">
+                {[...Array(5)].map((_, i) => (
+                    <svg key={i} className={`${className} text-amber-500`} fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    </svg>
+                ))}
+            </div>
+        );
+
+        const App = () => {
+            const [scrolled, setScrolled] = useState(false);
+            const [menuOpen, setMenuOpen] = useState(false);
+            const [bookingOpen, setBookingOpen] = useState(false);
+
+            useEffect(() => {
+                const handleScroll = () => setScrolled(window.scrollY > 50);
+                window.addEventListener('scroll', handleScroll);
+                return () => window.removeEventListener('scroll', handleScroll);
+            }, []);
+
+            const scrollTo = (id) => {
+                setMenuOpen(false);
+                const el = document.getElementById(id);
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+            };
+
+            return (
+                <div className="min-h-screen bg-[#0c0c0c] text-white">
+                    {/* Nav */}
+                    <nav className={`fixed top-0 w-full z-50 transition-all duration-500 ${scrolled ? 'glass py-4 shadow-2xl' : 'py-8'}`}>
+                        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+                            <Logo />
+                            <div className="hidden md:flex items-center space-x-10 text-[10px] font-black uppercase tracking-widest shrink-0">
+                                {['Services', 'Location'].map(item => (
+                                    <button key={item} onClick={() => scrollTo(item.toLowerCase())} className="hover:text-amber-500 transition-colors">{item}</button>
+                                ))}
+                                <button onClick={() => setBookingOpen(true)} className="bg-amber-shimmer px-6 py-3 rounded-full hover:brightness-110 transition-all border border-amber-500/20 shadow-lg shadow-amber-900/20">CALL TO BOOK</button>
+                            </div>
+                            <button onClick={() => setMenuOpen(true)} className="md:hidden text-white">
+                                <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 8h16M4 16h16"/></svg>
+                            </button>
+                        </div>
+                    </nav>
+
+                    {/* Mobile Menu */}
+                    <div className={`fixed inset-0 z-[60] bg-[#0c0c0c] transition-transform duration-500 ${menuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+                        <div className="p-8 flex flex-col h-full">
+                            <div className="flex justify-between items-center mb-16">
+                                <Logo />
+                                <button onClick={() => setMenuOpen(false)}><svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" strokeWidth="2"/></svg></button>
+                            </div>
+                            <div className="flex flex-col space-y-8">
+                                {['Services', 'Location'].map(item => (
+                                    <button key={item} onClick={() => scrollTo(item.toLowerCase())} className="text-5xl font-modern font-bold text-left hover:text-amber-500">{item}</button>
+                                ))}
+                                <button onClick={() => { setMenuOpen(false); setBookingOpen(true); }} className="text-5xl font-modern font-bold text-left text-amber-600">CALL NOW</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Hero */}
+                    <section className="relative h-screen flex items-center justify-center overflow-hidden">
+                        <div className="absolute inset-0 z-0">
+                            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=2000" className="w-full h-full object-cover opacity-15 grayscale" alt="Stone Ridge Barber Shop" />
+                            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#0c0c0c]"></div>
+                        </div>
+                        <div className="relative z-10 text-center px-6 w-full">
+                            <div className="inline-block px-4 py-1 border border-amber-500/30 rounded-full mb-8 bg-amber-500/5 backdrop-blur-sm">
+                                <span className="text-[10px] font-black tracking-[0.5em] text-amber-500 uppercase italic">Stone Ridge Community's Finest</span>
+                            </div>
+                            <h1 className="text-[10vw] sm:text-7xl md:text-[8rem] lg:text-[9.5rem] font-modern font-bold leading-[1.1] md:leading-none tracking-tighter mb-8 accent-gradient">
+                                CLASSIC<br/>CRAFT
+                            </h1>
+                            <p className="max-w-xl mx-auto text-stone-500 text-lg mb-12">Premier grooming in Aldie. We honor the traditions of barbering while mastering modern techniques.</p>
+                            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onClick={() => setBookingOpen(true)} className="bg-amber-shimmer px-12 py-5 rounded-full font-bold uppercase tracking-widest hover:scale-105 transition-all shadow-2xl shadow-amber-900/40 border border-amber-500/30">CALL TO BOOK</button>
+                                <a href={INFO.mapsUrl} target="_blank" rel="noopener noreferrer" className="border border-white/10 bg-white/5 backdrop-blur-md px-12 py-5 rounded-full font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all shadow-2xl inline-flex items-center justify-center gap-2">
+                                    Get Directions
+                                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+                                </a>
+                            </div>
+                            <div className="mt-12 flex flex-col items-center gap-3">
+                                <Stars />
+                                <a href={INFO.reviewUrl} target="_blank" rel="noopener noreferrer" className="text-stone-500 hover:text-amber-500 transition-colors text-[10px] uppercase font-black tracking-[0.2em]">
+                                    Review us on Google
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* Services */}
+                    <section id="services" className="py-32 px-6">
+                        <div className="max-w-7xl mx-auto">
+                            <div className="mb-20">
+                                <span className="text-amber-500 text-[10px] font-black tracking-widest uppercase mb-4 block">Our Specialties</span>
+                                <h2 className="text-4xl sm:text-5xl md:text-7xl font-modern font-bold">THE MENU</h2>
+                            </div>
+                            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                                {INFO.services.map((s, i) => (
+                                    <div key={i} className="glass p-10 rounded-2xl group hover:border-amber-500/50 transition-all flex flex-col justify-between border border-white/5">
+                                        <div>
+                                            <h3 className="text-2xl font-bold mb-6 text-white group-hover:text-amber-400 transition-colors">{s.name}</h3>
+                                            <p className="text-stone-500 mb-8 leading-relaxed">{s.desc}</p>
+                                        </div>
+                                        <div className="h-[1px] w-full bg-white/5 group-hover:bg-amber-500/20 transition-all"></div>
+                                    </div>
+                                ))}
+                                <div className="glass p-10 rounded-2xl group hover:border-amber-500/50 transition-all flex flex-col justify-center items-center text-center border border-white/5">
+                                    <h3 className="text-2xl font-modern font-bold text-stone-700 group-hover:text-amber-600 transition-colors">CUSTOM SERVICES</h3>
+                                    <p className="text-stone-500 mt-4 text-xs uppercase font-black tracking-widest">Tailored to your needs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* Location & Hours */}
+                    <section id="location" className="py-32 px-6 bg-[#0a0a0a]">
+                        <div className="max-w-7xl mx-auto">
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
+                                <div className="order-2 lg:order-1">
+                                    <span className="text-amber-500 text-[10px] font-black tracking-widest uppercase mb-4 block">The Shop</span>
+                                    <h2 className="text-4xl sm:text-5xl font-modern font-bold mb-12">VILLAGE CENTER</h2>
+                                    <div className="space-y-12">
+                                        <div>
+                                            <h4 className="text-xs font-black text-stone-600 uppercase tracking-widest mb-4">Location</h4>
+                                            <p className="text-2xl sm:text-3xl font-bold mb-2">{INFO.address}</p>
+                                            <p className="text-stone-500 text-lg mb-6">Located in: {INFO.center}</p>
+                                            <div className="flex flex-wrap gap-4">
+                                                <a href={INFO.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 bg-amber-900 hover:bg-amber-800 text-white px-8 py-4 rounded-xl font-bold uppercase tracking-widest transition-all shadow-lg shadow-amber-900/20">
+                                                    Navigation
+                                                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                                </a>
+                                                <a href={INFO.reviewUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 border border-white/10 hover:border-amber-500/50 bg-white/5 text-white px-8 py-4 rounded-xl font-bold uppercase tracking-widest transition-all">
+                                                    Leave a Review
+                                                    <Stars className="w-4 h-4" />
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <h4 className="text-xs font-black text-stone-600 uppercase tracking-widest mb-4">Contact</h4>
+                                            <a href={`tel:${INFO.phone}`} className="text-3xl sm:text-4xl font-modern font-bold hover:text-amber-500 transition-colors tracking-tighter">{INFO.phone}</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="glass p-8 sm:p-12 rounded-3xl order-1 lg:order-2 border border-white/5">
+                                    <h3 className="text-xl sm:text-2xl font-modern font-bold mb-10 text-amber-500 uppercase">Hours</h3>
+                                    <div className="space-y-6">
+                                        {INFO.hours.map((h, i) => (
+                                            <div key={i} className="flex justify-between border-b border-white/5 pb-4 last:border-0">
+                                                <span className="text-stone-500 font-bold uppercase text-[10px] sm:text-[11px] tracking-widest">{h.day}</span>
+                                                <span className={`font-medium text-sm sm:text-base ${h.day === 'Saturday' || h.day === 'Sunday' ? 'text-amber-200' : ''}`}>{h.time}</span>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* Footer */}
+                    <footer className="py-20 px-6 border-t border-white/5">
+                        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+                            <Logo />
+                            <p className="text-stone-700 text-[10px] font-bold tracking-widest uppercase text-center">© {new Date().getFullYear()} {INFO.name}. All Rights Reserved.</p>
+                        </div>
+                    </footer>
+
+                    {/* Modal */}
+                    {bookingOpen && <BookingModal onClose={() => setBookingOpen(false)} />}
+                </div>
+            );
+        };
+
+        const BookingModal = ({ onClose }) => (
+            <div className="fixed inset-0 z-[100] flex items-center justify-center p-6">
+                <div className="absolute inset-0 bg-black/95 backdrop-blur-xl" onClick={onClose}></div>
+                <div className="glass relative max-w-lg w-full p-8 sm:p-12 rounded-3xl text-center border border-amber-500/20">
+                    <h2 className="text-3xl sm:text-4xl font-modern font-bold mb-6 text-white uppercase">RESERVE</h2>
+                    <p className="text-stone-400 mb-10 leading-relaxed">We recommend calling ahead to ensure minimal wait times or to book a specific session.</p>
+                    <a href={`tel:${INFO.phone}`} className="block w-full bg-amber-shimmer py-5 rounded-2xl text-xl font-bold mb-4 hover:brightness-110 transition-all shadow-xl shadow-amber-900/30">CALL {INFO.phone}</a>
+                    <button onClick={onClose} className="text-stone-600 uppercase text-[10px] font-black tracking-widest hover:text-white transition-colors mt-6">Close Window</button>
+                </div>
+            </div>
+        );
+
+        const container = document.getElementById('root');
+        if (container) {
+            const root = createRoot(container);
+            root.render(<App />);
+        }
+    </script>
+</body>
+</html>
